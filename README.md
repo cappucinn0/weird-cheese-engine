@@ -1,6 +1,7 @@
 # Weird Cheese
 
-A chessboard and a small reinforcement-learning model with **64 learned weights**, positional heuristics, and tactical search, playing against **Stockfish at its minimum 1320 Elo target**. A 1000 Elo opponent was requested, but this build does not support that value. Training, inference, and model storage all run in your browser. Manual two-player play is available.
+A chessboard and a small reinforcement-learning model with **64 learned weights**, positional heuristics, and tactical search, playing against **Stockfish at its minimum 1320 Elo target**. 
+Training, inference, and model storage all run in your browser. Manual two-player play is available.
 
 ## Run the board
 
